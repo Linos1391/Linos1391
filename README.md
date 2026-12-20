@@ -40,12 +40,12 @@
       <img src="profile/stats.svg">
     </td>
     <td align="center">
-      <img src="profile/wakatime.svg" width="50%">
+      <img src="profile/wakatime.svg" width="100%">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="profile/top-langs.svg" width="50%">
+      <img src="profile/top-langs.svg" width="100%">
     </td>
   </tr>
 </table>
