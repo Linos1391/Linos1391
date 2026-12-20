@@ -34,8 +34,18 @@
 
 # 📊 My stats:
 
-<div style="display: flex">
-<img src="profile/stats.svg" width = "370">
-<img src="profile/wakatime.svg" width = "370">
-<img src="profile/top-langs.svg" width = "370">
-</div>
+<table>
+  <tr>
+    <td rowspan="2" align="center" width="100%">
+      <img src="profile/stats.svg">
+    </td>
+    <td align="center">
+      <img src="profile/wakatime.svg" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="profile/top-langs.svg" width="100%">
+    </td>
+  </tr>
+</table>
