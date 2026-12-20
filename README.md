@@ -36,16 +36,16 @@
 
 <table>
   <tr>
-    <td rowspan="2" align="center" width="50%">
+    <td align="center" width="50%">
       <img src="profile/stats.svg">
     </td>
-    <td align="center">
-      <img src="profile/wakatime.svg" width="100%">
+    <td rowspan="2" align="center">
+      <img src="profile/top-langs.svg" width="100%">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="profile/top-langs.svg" width="100%">
+      <img src="profile/wakatime.svg" width="100%">
     </td>
   </tr>
 </table>
