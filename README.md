@@ -34,6 +34,6 @@
 
 # 📊 My stats:
 
-<img src="profile/stats.svg" width = "370">
-<img src="profile/top-langs.svg" width = "370">
-<img src="profile/wakatime.svg" width = "370">
+<img src="profile/stats.svg" width = "90%">
+<img src="profile/top-langs.svg" width = "90%">
+<img src="profile/wakatime.svg" width = "90%">
