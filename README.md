@@ -5,20 +5,20 @@
 
 ### 🌟 Interest Field:
 - I love AI, especially Text generation and Computer vision... And sometimes I feel AGI is going too far.
-- Create a device that connects humans.
+- Quantum mechanics and foresights.
 
 ### 💻 Languages and Tools:
 <div>
   <a href="https://www.python.org/"><img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" width="35px"></a>
   <a href="https://rust-lang.org/"><img src="https://github.com/devicons/devicon/blob/master/icons/rust/rust-original.svg" width="35px"></a>
-  <a href="https://godotengine.org/"><img src="https://github.com/devicons/devicon/blob/master/icons/godot/godot-original.svg" width="35px"></a>
-  <a href="https://www.w3schools.com/html/"><img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" width="35px"></a>
-  <a href="https://www.w3schools.com/Css/"><img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" width="35px"></a>
-  <a href="https://www.w3schools.com/js/"><img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="35px"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" width="35px"></a>
+  <a href="https://react.dev/"><img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" width="35px"></a>
+  <a href="https://tailwindcss.com/"><img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" width="35px"></a>
 </div>
 
-- My favorite language is Python, used to learn C++ but it got rusty by time.
-- I know a bit of HTML and CSS, but suck at Javascript.
+- My favorite language is Python. I used to learn C++ but it got "rusty" by time, won't touch it in far future.
+- For web development, I dapped in Typescript, React and TailwindCSS. If someone ever throws `.js` file at me, they won't see tomorrow light (not a threat).
+- And more but they're either I'm not proficient yet or too lazy to add!
 
 <!--
 ### 🎮 Games: (Itch.io)
